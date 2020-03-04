@@ -10,6 +10,18 @@ POST /pipelines/
 }
 ```
 
+# delete existing repository pipeline.
+Delete an existing pipeline.
+
+POST /pipelines/
+```javascript
+{
+  "action_type": "delete",
+  "owner": "scalecube",
+  "repo": "robokit"
+}
+```
+
 # deploy a namespace.
 trigger a continuous delivery pipeline for a given branch
 
