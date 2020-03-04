@@ -6,7 +6,7 @@ POST /pipelines/
 {
   "action_type": "install",
   "owner": "scalecube",
-  "repo": "github-gateway"
+  "repo": "robokit"
 }
 ```
 
@@ -23,7 +23,7 @@ POST /pipelines/
   "sha": "905de160be1c84e65dda76f4aaac557d861a5e4f",
   "is_pull_request": true,
   "issue_number": 9,
-  "namespace": "scalecube-github-gateway-develop",
+  "namespace": "scalecube-robokit-develop",
   "labeled": true,
   "labels": [
     "DEPLOY"
@@ -46,7 +46,7 @@ POST /pipelines/
 {
   "action_type": "cancel",
   "owner": "scalecube",
-  "repo": "github-gateway"
+  "repo": "robokit"
   "id": "FGD2342SFSDG4fDDFA"
 }
 ```
