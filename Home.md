@@ -46,7 +46,7 @@ POST /pipelines/
 200 OK response:
 ```javascript
 {
-  id:"FGD2342SFSDG4fDDFA"
+  eventId:"FGD2342SFSDG4fDDFA"
 }
 ```
 
