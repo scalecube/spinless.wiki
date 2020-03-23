@@ -1,27 +1,3 @@
-# install new repository pipeline.
-create a new deployment pipeline that will be triggered later as part of Continuous Delivery
-
-POST /pipelines/
-```javascript
-{
-  "action_type": "install",
-  "owner": "scalecube",
-  "repo": "robokit"
-}
-```
-
-# delete existing repository pipeline.
-Delete an existing pipeline.
-
-POST /pipelines/
-```javascript
-{
-  "action_type": "delete",
-  "owner": "scalecube",
-  "repo": "robokit"
-}
-```
-
 # deploy a namespace.
 trigger a continuous delivery pipeline for a given branch
 
