@@ -23,7 +23,7 @@ POST /helm/deploy
 200 OK response:
 ```javascript
 {
-  eventId:"FGD2342SFSDG4fDDFA"
+    "id": "010505b7-7a6e-11ea-9a55-a86daaca0fd6"
 }
 ```
 
