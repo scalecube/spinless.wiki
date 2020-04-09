@@ -1,7 +1,7 @@
-# deploy a namespace.
+# Helm deploy.
 trigger a continuous delivery pipeline for a given branch
 
-POST /pipelines/
+POST /helm/deploy
 ```javascript
 {
   "action_type": "deploy",
@@ -26,15 +26,32 @@ POST /pipelines/
 }
 ```
 
-cancel deploy pipeline.
-Cancel the deployment pipeline
+---
 
-POST /pipelines/
+cancel deploy pipeline.
+
+GET /helm/deploy/cancel/<job_id>
 ```javascript
-{
-  "action_type": "cancel",
-  "owner": "scalecube",
-  "repo": "robokit"
-  "id": "FGD2342SFSDG4fDDFA"
-}
+{}
 ```
+
+---
+
+Get helm deploy job status
+GET /helm/deploy/status/<job_id>
+```javascript
+{}
+```
+
+---
+
+Manage artifact registries:
+
+POST /repositories/<type>/<name>
+GET /repositories/<type>/<name>
+DELETE /repositories/<type>/<name>
+
+---
+
+Manage kubernetes contexts
+/kubernetes/contexts/<name>
