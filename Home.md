@@ -4,18 +4,19 @@ trigger a continuous delivery pipeline for a given branch
 POST /helm/deploy
 ```javascript
 {
-  "action_type": "deploy",
-  "owner": "scalecube",
-  "repo": "github-gateway",
-  "branch_name": "develop",
-  "sha": "905de160be1c84e65dda76f4aaac557d861a5e4f",
-  "is_pull_request": true,
-  "issue_number": 9,
-  "namespace": "scalecube-robokit-develop",
-  "labeled": true,
-  "labels": [
-    "DEPLOY"
-  ]
+	"owner":"scalecube",
+	"repo":"spinless",
+	"branch_name":"feature-1",
+	"sha":"0d32cee29ccb458af593bd45e26dd7aa9a95f8d1",
+	"is_pull_request":true,
+	"issue_number":1,
+	"namespace":"scalecube-spinless-pr-1",
+	"labeled":true,
+	"labels":[":rocket: DEPLOY (robo-kit)","ReadyForReview"],
+	"user":"john doe",
+	"avatar":"https://avatars0.githubusercontent.com/u/170xxx?v=4",
+	"id":"a913f180-7a6a-xxxx-xxxx-4dxxxefd130",
+	"node_id":"MxxxxludGVncmxxxxxW5zdGFsbGF0aW9uxxxx3NQ=="
 }
 ```
 
