@@ -49,10 +49,13 @@ GET /helm/deploy/status/<job_id>
 Manage artifact registries:
 
 POST /repositories/<type>/<name>
+
 GET /repositories/<type>/<name>
+
 DELETE /repositories/<type>/<name>
 
 ---
 
 Manage kubernetes contexts
+
 /kubernetes/contexts/<name>
