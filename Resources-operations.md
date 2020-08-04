@@ -11,8 +11,8 @@ Account is part of JWT token claims ([..., "account:develop", "account:staging",
 
 User having claims for specific account can manipulate resources that "belong" to this account, and "on behalf" of this account.
 
-"On behalf" - means using aws AMI and role, that are set in "accounts" vault path. (will talk later)
-"belong" - means created using the account owner's credentials (in case of aws - aws_access_key and aws_secret_key
+_"On behalf"_ - means using aws AMI and role, that are set in "accounts" vault path. (will talk later)
+_"belong"_ - means created using the account owner's credentials (in case of aws - aws_access_key and aws_secret_key
 
 ### Accounts
 
@@ -22,6 +22,7 @@ Accounts data are stored under Vault path:
 
 ```
 $base_path/accounts/$account_name
+```
 
 For now, one account has these attributes:
 ```
@@ -64,6 +65,7 @@ Roles need to be set up in AWS account having the following permissions (access 
     ]
 }
 ```
+
  - $terraform-lock-table - name of dynamodb table used to lock terraform states (used in TF backend configuration ( [has to be configurable](https://github.com/scalecube/spinless/issues/64) )
  - $account - account name
  - $bucket_name - name of bucket where all the terraform states are kept
@@ -86,7 +88,7 @@ resource_info.yaml
 ```
  - **terraform.tfstate**  - terraform resource's state
  - **resource.tfvars**    - terraform resource's variables (used to create/update resource)
- - **resource_info.yaml   - resource's meta info: can store variable additional information about the resource (for now - module url and version of tf code)
+ - **resource_info.yaml**   - resource's meta info: can store variable additional information about the resource (for now - module url and version of tf code)
 
 ## Resource types
 The only resource type supported now is: 
