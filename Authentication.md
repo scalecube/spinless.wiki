@@ -5,7 +5,7 @@ Spinless uses **JWT token** sent in Bearer header in order to authorize access t
 Example:
 ```
 curl --request POST \
-  --url http://localhost:5000/helm/deploy \
+  --url $base_url/helm/deploy \
   --header 'authorization: Bearer eyJhbhahahaGciOithatistokenJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IlF' \
   --header 'content-type: application/json' \
   --data '{"one" : "two"}'
@@ -43,7 +43,7 @@ Spinless is using Auth0 for user management. So, tokens are issued by Auth0, and
 ### API to get token:
 ```
 curl --request POST \
-  --url http://localhost:5000/token \
+  --url $base_url/token \
   --header 'content-type: application/json' \
   --data '{
 	"username": "username@mail.com",
