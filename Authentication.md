@@ -56,7 +56,7 @@ Sample response:
 ```
 {
   "access_token": "jwt_token",
-  "expires_in": 6666,
+  "expires_in": 12345,
   "token_type": "Bearer"
 }
 ```
